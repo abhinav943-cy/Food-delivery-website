@@ -149,10 +149,8 @@ Contributions are welcome! Please fork the repository and create a pull request 
 
 👨‍💻 Contributors
 
-[Dulanjali Senarathna](https://github.com/DulanjaliSenarathna)
+[Abhinav Kannougiya]([(https://github.com/abhinav943-cy)])
  — Project Owner
-
-[prem2621](https://github.com/prem2621)
  — Bug fixes, secure env handling, image display improvement
 
 ## 📫 Contact
