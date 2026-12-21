@@ -41,7 +41,7 @@ Make sure you have Node.js (v20+ recommended) and npm installed.
 
 ### Clone the Repository
 ```sh
-git clone https://github.com/DulanjaliSenarathna/mern-food-delivery-app.git
+git clone [https://github.com/DulanjaliSenarathna](https://github.com/settings/profile)/mern-food-delivery-app.git
 cd mern-food-delivery-app
 ```
 
@@ -149,7 +149,7 @@ Contributions are welcome! Please fork the repository and create a pull request 
 
 👨‍💻 Contributors
 
-[Abhinav Kannougiya]([(https://github.com/abhinav943-cy)])
+[Abhinav Kannougiya]([(https://github.com/settings/profile)])
  — Project Owner
  — Bug fixes, secure env handling, image display improvement
 
