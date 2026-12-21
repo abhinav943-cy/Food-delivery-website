@@ -41,8 +41,8 @@ Make sure you have Node.js (v20+ recommended) and npm installed.
 
 ### Clone the Repository
 ```sh
-git clone [https://github.com/DulanjaliSenarathna](https://github.com/settings/profile)/mern-food-delivery-app.git
-cd mern-food-delivery-app
+git clone https://github.com/abhinav943-cy/Food-delivery-website.git
+cd Food-delivery-website
 ```
 
 ## Backend Setup
